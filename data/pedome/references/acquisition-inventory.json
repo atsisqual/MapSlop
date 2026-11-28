@@ -1,0 +1,5040 @@
+{
+  "date": "2026-11-28",
+  "scope": {
+    "bbox_wgs84": [
+      -8.395,
+      41.4105,
+      -8.383,
+      41.4195
+    ],
+    "target_buildings": 527,
+    "target_road_records": 179,
+    "grid_spacing_m_nominal": 50,
+    "grid_method": "Local equirectangular approximation; inventory cells only, not an imagery acquisition from Google"
+  },
+  "rights": {
+    "google_earth": "https://www.google.com/help/terms_maps-earth/",
+    "google_platform_eea": "https://cloud.google.com/terms/maps-platform/eea",
+    "google_images_acquired": 0
+  },
+  "existing_dgt_orthophotos": [
+    {
+      "release": "geodata-dgt-pedome-20261127",
+      "filename": "ORTOS-2025-cog-25cm-084-2_v01.tif",
+      "bytes": 537517351,
+      "sha256": "090b00636eb3539747716c5151ee4c4d641f8efa4b5b3e6ac815d67cfdbaa385",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-pedome-20261127",
+      "filename": "ORTOS-2025-cog-25cm-084-4_v01.tif",
+      "bytes": 565033580,
+      "sha256": "3773f1136f8b5dbc8811e23bd83231f0e04a08dfdea20a6f9b04f92b325190e1",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-1995-cog-1m-084-2_v01.tif",
+      "bytes": 34481129,
+      "sha256": "2b87e9ae464c2d1c1e27339724199b834108c82f39ca306a1bce657f2ec28d33",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-1995-cog-1m-084-4_v01.tif",
+      "bytes": 33116676,
+      "sha256": "3921636c6a8cf111c74ed0cb174a6a09aca57e95d825a7e585cf577fdfc49c96",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2004-cog-50cm-084-2_v01.tif",
+      "bytes": 131074584,
+      "sha256": "bee4b48170972214981cbc2f16ef88f0ad9e0280449454e111dd36b6a7425cfc",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2004-cog-50cm-084-4_v01.tif",
+      "bytes": 130116993,
+      "sha256": "a4eb3094cf25d68a72ad92d213252fe7a6303f5739d8b20b9a9d0b870412feb7",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2007-cog-50cm-084-2_v01.tif",
+      "bytes": 121854649,
+      "sha256": "d8cd15333d36ee77894b3785d43dbc1479e9c6752ad5e8f01b5d22d67ae6347b",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2007-cog-50cm-084-4_v01.tif",
+      "bytes": 123540690,
+      "sha256": "49b3f3d92c9b9c06d92b6731be899cbd8683768657196a8eddcf45b9be07b14a",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2010-cog-50cm-084-2_v01.tif",
+      "bytes": 141620779,
+      "sha256": "99e17f91b74598b938eb0a3eef4dbbe6d3ed8b375169823ff928400c4cb94f23",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2010-cog-50cm-084-4_v01.tif",
+      "bytes": 144335373,
+      "sha256": "0e490f03522be3bae3e29d9bb52a723042ecd66b65359c41edbae0ff1e5a547d",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2012-cog-50cm-084-2_v01.tif",
+      "bytes": 131690796,
+      "sha256": "96ba0fc4863e2df3cdbadd77b143643fd30c8bf3c7f45c49640600ea9c46d07d",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2012-cog-50cm-084-4_v01.tif",
+      "bytes": 141379014,
+      "sha256": "a080d0a35d65170a3a5089e2fd5f2454035594e2a14791b248547915b1ecb9d6",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2015-cog-50cm-084-2_v01.tif",
+      "bytes": 139976974,
+      "sha256": "06ef11037822a027709719fdbfe499f3b7c42716f4341ecd538c9991dda70fae",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2015-cog-50cm-084-4_v01.tif",
+      "bytes": 143457316,
+      "sha256": "49e3c64edef1396ed1a4658855c7e858fef6bb1e4b740bd84138c074b74b092d",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2018-cog-25cm-084-2_v01.tif",
+      "bytes": 592606324,
+      "sha256": "230e4efb44d84ddc25fea1186c7108c9d6e1315e4bc1cbb48ac6d4ec23322b9b",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2018-cog-25cm-084-4_v01.tif",
+      "bytes": 583936462,
+      "sha256": "0c70654acc65ca4f1ab03d38ef65ad4371d4e38077922e4a11b3cf61505c2ef3",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2021-cog-25cm-084-2_v01.tif",
+      "bytes": 491964222,
+      "sha256": "d2f7321501752ec7584915c6cbf4eb2c7fda5610be797e93dba8b80829920501",
+      "state": "existing_private_archive_metadata_verified"
+    },
+    {
+      "release": "geodata-dgt-history-20261127",
+      "filename": "ORTOS-2021-cog-25cm-084-4_v01.tif",
+      "bytes": 503684346,
+      "sha256": "f22d19795ca247332efc972334647f3b796326ec1461852607383c2c5be5e8a1",
+      "state": "existing_private_archive_metadata_verified"
+    }
+  ],
+  "existing_dgt_bytes": 4691387258,
+  "candidate_sources": [
+    {
+      "url": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/2-igreja_paroquial_de_pedome",
+      "scope": "Igreja",
+      "state": "permission_unverified_no_download"
+    },
+    {
+      "url": "https://www.jf-pedome.pt/",
+      "scope": "Património e locais",
+      "state": "permission_unverified_no_download"
+    },
+    {
+      "url": "https://arquivoalbertosampaio.org/details?id=101205",
+      "scope": "Levantamento cultural, fotografias positivas de múltiplas freguesias incluindo Pedome",
+      "state": "permission_and_item_location_unverified"
+    },
+    {
+      "url": "https://arquivoalbertosampaio.org/details?id=101210",
+      "scope": "Levantamento cultural, negativos de múltiplas freguesias incluindo Pedome",
+      "state": "permission_and_item_location_unverified"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Category:Churches_in_Vila_Nova_de_Famalic%C3%A3o",
+      "scope": "Pesquisa por igreja; nenhuma foto de Pedome confirmada",
+      "state": "candidate_only"
+    },
+    {
+      "url": "https://www.mapillary.com/",
+      "scope": "Metadados: consulta anterior 0 em 16 células; controlo positivo necessário",
+      "state": "coverage_unconfirmed"
+    },
+    {
+      "url": "https://kartaview.org/",
+      "scope": "Cobertura de rua",
+      "state": "coverage_unconfirmed"
+    }
+  ],
+  "new_image_files": 0,
+  "coverage_cells": [
+    {
+      "id": "P-00-00",
+      "bbox": [
+        -8.395,
+        41.4105,
+        -8.39440108,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-01",
+      "bbox": [
+        -8.39440108,
+        41.4105,
+        -8.39380215,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-02",
+      "bbox": [
+        -8.39380215,
+        41.4105,
+        -8.39320323,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-03",
+      "bbox": [
+        -8.39320323,
+        41.4105,
+        -8.39260431,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-04",
+      "bbox": [
+        -8.39260431,
+        41.4105,
+        -8.39200538,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-05",
+      "bbox": [
+        -8.39200538,
+        41.4105,
+        -8.39140646,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-06",
+      "bbox": [
+        -8.39140646,
+        41.4105,
+        -8.39080753,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-07",
+      "bbox": [
+        -8.39080753,
+        41.4105,
+        -8.39020861,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-08",
+      "bbox": [
+        -8.39020861,
+        41.4105,
+        -8.38960969,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-09",
+      "bbox": [
+        -8.38960969,
+        41.4105,
+        -8.38901076,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-10",
+      "bbox": [
+        -8.38901076,
+        41.4105,
+        -8.38841184,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-11",
+      "bbox": [
+        -8.38841184,
+        41.4105,
+        -8.38781292,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-12",
+      "bbox": [
+        -8.38781292,
+        41.4105,
+        -8.38721399,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-13",
+      "bbox": [
+        -8.38721399,
+        41.4105,
+        -8.38661507,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-14",
+      "bbox": [
+        -8.38661507,
+        41.4105,
+        -8.38601614,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-15",
+      "bbox": [
+        -8.38601614,
+        41.4105,
+        -8.38541722,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-16",
+      "bbox": [
+        -8.38541722,
+        41.4105,
+        -8.3848183,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-17",
+      "bbox": [
+        -8.3848183,
+        41.4105,
+        -8.38421937,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-18",
+      "bbox": [
+        -8.38421937,
+        41.4105,
+        -8.38362045,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-19",
+      "bbox": [
+        -8.38362045,
+        41.4105,
+        -8.38302153,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-00-20",
+      "bbox": [
+        -8.38302153,
+        41.4105,
+        -8.383,
+        41.41094916
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-00",
+      "bbox": [
+        -8.395,
+        41.41094916,
+        -8.39440108,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-01",
+      "bbox": [
+        -8.39440108,
+        41.41094916,
+        -8.39380215,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-02",
+      "bbox": [
+        -8.39380215,
+        41.41094916,
+        -8.39320323,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-03",
+      "bbox": [
+        -8.39320323,
+        41.41094916,
+        -8.39260431,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-04",
+      "bbox": [
+        -8.39260431,
+        41.41094916,
+        -8.39200538,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-05",
+      "bbox": [
+        -8.39200538,
+        41.41094916,
+        -8.39140646,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-06",
+      "bbox": [
+        -8.39140646,
+        41.41094916,
+        -8.39080753,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-07",
+      "bbox": [
+        -8.39080753,
+        41.41094916,
+        -8.39020861,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-08",
+      "bbox": [
+        -8.39020861,
+        41.41094916,
+        -8.38960969,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-09",
+      "bbox": [
+        -8.38960969,
+        41.41094916,
+        -8.38901076,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-10",
+      "bbox": [
+        -8.38901076,
+        41.41094916,
+        -8.38841184,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-11",
+      "bbox": [
+        -8.38841184,
+        41.41094916,
+        -8.38781292,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-12",
+      "bbox": [
+        -8.38781292,
+        41.41094916,
+        -8.38721399,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-13",
+      "bbox": [
+        -8.38721399,
+        41.41094916,
+        -8.38661507,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-14",
+      "bbox": [
+        -8.38661507,
+        41.41094916,
+        -8.38601614,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-15",
+      "bbox": [
+        -8.38601614,
+        41.41094916,
+        -8.38541722,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-16",
+      "bbox": [
+        -8.38541722,
+        41.41094916,
+        -8.3848183,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-17",
+      "bbox": [
+        -8.3848183,
+        41.41094916,
+        -8.38421937,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-18",
+      "bbox": [
+        -8.38421937,
+        41.41094916,
+        -8.38362045,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-19",
+      "bbox": [
+        -8.38362045,
+        41.41094916,
+        -8.38302153,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-01-20",
+      "bbox": [
+        -8.38302153,
+        41.41094916,
+        -8.383,
+        41.41139831
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-00",
+      "bbox": [
+        -8.395,
+        41.41139831,
+        -8.39440108,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-01",
+      "bbox": [
+        -8.39440108,
+        41.41139831,
+        -8.39380215,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-02",
+      "bbox": [
+        -8.39380215,
+        41.41139831,
+        -8.39320323,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-03",
+      "bbox": [
+        -8.39320323,
+        41.41139831,
+        -8.39260431,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-04",
+      "bbox": [
+        -8.39260431,
+        41.41139831,
+        -8.39200538,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-05",
+      "bbox": [
+        -8.39200538,
+        41.41139831,
+        -8.39140646,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-06",
+      "bbox": [
+        -8.39140646,
+        41.41139831,
+        -8.39080753,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-07",
+      "bbox": [
+        -8.39080753,
+        41.41139831,
+        -8.39020861,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-08",
+      "bbox": [
+        -8.39020861,
+        41.41139831,
+        -8.38960969,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-09",
+      "bbox": [
+        -8.38960969,
+        41.41139831,
+        -8.38901076,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-10",
+      "bbox": [
+        -8.38901076,
+        41.41139831,
+        -8.38841184,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-11",
+      "bbox": [
+        -8.38841184,
+        41.41139831,
+        -8.38781292,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-12",
+      "bbox": [
+        -8.38781292,
+        41.41139831,
+        -8.38721399,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-13",
+      "bbox": [
+        -8.38721399,
+        41.41139831,
+        -8.38661507,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-14",
+      "bbox": [
+        -8.38661507,
+        41.41139831,
+        -8.38601614,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-15",
+      "bbox": [
+        -8.38601614,
+        41.41139831,
+        -8.38541722,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-16",
+      "bbox": [
+        -8.38541722,
+        41.41139831,
+        -8.3848183,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-17",
+      "bbox": [
+        -8.3848183,
+        41.41139831,
+        -8.38421937,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-18",
+      "bbox": [
+        -8.38421937,
+        41.41139831,
+        -8.38362045,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-19",
+      "bbox": [
+        -8.38362045,
+        41.41139831,
+        -8.38302153,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-02-20",
+      "bbox": [
+        -8.38302153,
+        41.41139831,
+        -8.383,
+        41.41184747
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-00",
+      "bbox": [
+        -8.395,
+        41.41184747,
+        -8.39440108,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-01",
+      "bbox": [
+        -8.39440108,
+        41.41184747,
+        -8.39380215,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-02",
+      "bbox": [
+        -8.39380215,
+        41.41184747,
+        -8.39320323,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-03",
+      "bbox": [
+        -8.39320323,
+        41.41184747,
+        -8.39260431,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-04",
+      "bbox": [
+        -8.39260431,
+        41.41184747,
+        -8.39200538,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-05",
+      "bbox": [
+        -8.39200538,
+        41.41184747,
+        -8.39140646,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-06",
+      "bbox": [
+        -8.39140646,
+        41.41184747,
+        -8.39080753,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-07",
+      "bbox": [
+        -8.39080753,
+        41.41184747,
+        -8.39020861,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-08",
+      "bbox": [
+        -8.39020861,
+        41.41184747,
+        -8.38960969,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-09",
+      "bbox": [
+        -8.38960969,
+        41.41184747,
+        -8.38901076,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-10",
+      "bbox": [
+        -8.38901076,
+        41.41184747,
+        -8.38841184,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-11",
+      "bbox": [
+        -8.38841184,
+        41.41184747,
+        -8.38781292,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-12",
+      "bbox": [
+        -8.38781292,
+        41.41184747,
+        -8.38721399,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-13",
+      "bbox": [
+        -8.38721399,
+        41.41184747,
+        -8.38661507,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-14",
+      "bbox": [
+        -8.38661507,
+        41.41184747,
+        -8.38601614,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-15",
+      "bbox": [
+        -8.38601614,
+        41.41184747,
+        -8.38541722,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-16",
+      "bbox": [
+        -8.38541722,
+        41.41184747,
+        -8.3848183,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-17",
+      "bbox": [
+        -8.3848183,
+        41.41184747,
+        -8.38421937,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-18",
+      "bbox": [
+        -8.38421937,
+        41.41184747,
+        -8.38362045,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-19",
+      "bbox": [
+        -8.38362045,
+        41.41184747,
+        -8.38302153,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-03-20",
+      "bbox": [
+        -8.38302153,
+        41.41184747,
+        -8.383,
+        41.41229662
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-00",
+      "bbox": [
+        -8.395,
+        41.41229662,
+        -8.39440108,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-01",
+      "bbox": [
+        -8.39440108,
+        41.41229662,
+        -8.39380215,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-02",
+      "bbox": [
+        -8.39380215,
+        41.41229662,
+        -8.39320323,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-03",
+      "bbox": [
+        -8.39320323,
+        41.41229662,
+        -8.39260431,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-04",
+      "bbox": [
+        -8.39260431,
+        41.41229662,
+        -8.39200538,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-05",
+      "bbox": [
+        -8.39200538,
+        41.41229662,
+        -8.39140646,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-06",
+      "bbox": [
+        -8.39140646,
+        41.41229662,
+        -8.39080753,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-07",
+      "bbox": [
+        -8.39080753,
+        41.41229662,
+        -8.39020861,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-08",
+      "bbox": [
+        -8.39020861,
+        41.41229662,
+        -8.38960969,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-09",
+      "bbox": [
+        -8.38960969,
+        41.41229662,
+        -8.38901076,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-10",
+      "bbox": [
+        -8.38901076,
+        41.41229662,
+        -8.38841184,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-11",
+      "bbox": [
+        -8.38841184,
+        41.41229662,
+        -8.38781292,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-12",
+      "bbox": [
+        -8.38781292,
+        41.41229662,
+        -8.38721399,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-13",
+      "bbox": [
+        -8.38721399,
+        41.41229662,
+        -8.38661507,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-14",
+      "bbox": [
+        -8.38661507,
+        41.41229662,
+        -8.38601614,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-15",
+      "bbox": [
+        -8.38601614,
+        41.41229662,
+        -8.38541722,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-16",
+      "bbox": [
+        -8.38541722,
+        41.41229662,
+        -8.3848183,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-17",
+      "bbox": [
+        -8.3848183,
+        41.41229662,
+        -8.38421937,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-18",
+      "bbox": [
+        -8.38421937,
+        41.41229662,
+        -8.38362045,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-19",
+      "bbox": [
+        -8.38362045,
+        41.41229662,
+        -8.38302153,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-04-20",
+      "bbox": [
+        -8.38302153,
+        41.41229662,
+        -8.383,
+        41.41274578
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-00",
+      "bbox": [
+        -8.395,
+        41.41274578,
+        -8.39440108,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-01",
+      "bbox": [
+        -8.39440108,
+        41.41274578,
+        -8.39380215,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-02",
+      "bbox": [
+        -8.39380215,
+        41.41274578,
+        -8.39320323,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-03",
+      "bbox": [
+        -8.39320323,
+        41.41274578,
+        -8.39260431,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-04",
+      "bbox": [
+        -8.39260431,
+        41.41274578,
+        -8.39200538,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-05",
+      "bbox": [
+        -8.39200538,
+        41.41274578,
+        -8.39140646,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-06",
+      "bbox": [
+        -8.39140646,
+        41.41274578,
+        -8.39080753,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-07",
+      "bbox": [
+        -8.39080753,
+        41.41274578,
+        -8.39020861,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-08",
+      "bbox": [
+        -8.39020861,
+        41.41274578,
+        -8.38960969,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-09",
+      "bbox": [
+        -8.38960969,
+        41.41274578,
+        -8.38901076,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-10",
+      "bbox": [
+        -8.38901076,
+        41.41274578,
+        -8.38841184,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-11",
+      "bbox": [
+        -8.38841184,
+        41.41274578,
+        -8.38781292,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-12",
+      "bbox": [
+        -8.38781292,
+        41.41274578,
+        -8.38721399,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-13",
+      "bbox": [
+        -8.38721399,
+        41.41274578,
+        -8.38661507,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-14",
+      "bbox": [
+        -8.38661507,
+        41.41274578,
+        -8.38601614,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-15",
+      "bbox": [
+        -8.38601614,
+        41.41274578,
+        -8.38541722,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-16",
+      "bbox": [
+        -8.38541722,
+        41.41274578,
+        -8.3848183,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-17",
+      "bbox": [
+        -8.3848183,
+        41.41274578,
+        -8.38421937,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-18",
+      "bbox": [
+        -8.38421937,
+        41.41274578,
+        -8.38362045,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-19",
+      "bbox": [
+        -8.38362045,
+        41.41274578,
+        -8.38302153,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-05-20",
+      "bbox": [
+        -8.38302153,
+        41.41274578,
+        -8.383,
+        41.41319493
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-00",
+      "bbox": [
+        -8.395,
+        41.41319493,
+        -8.39440108,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-01",
+      "bbox": [
+        -8.39440108,
+        41.41319493,
+        -8.39380215,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-02",
+      "bbox": [
+        -8.39380215,
+        41.41319493,
+        -8.39320323,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-03",
+      "bbox": [
+        -8.39320323,
+        41.41319493,
+        -8.39260431,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-04",
+      "bbox": [
+        -8.39260431,
+        41.41319493,
+        -8.39200538,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-05",
+      "bbox": [
+        -8.39200538,
+        41.41319493,
+        -8.39140646,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-06",
+      "bbox": [
+        -8.39140646,
+        41.41319493,
+        -8.39080753,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-07",
+      "bbox": [
+        -8.39080753,
+        41.41319493,
+        -8.39020861,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-08",
+      "bbox": [
+        -8.39020861,
+        41.41319493,
+        -8.38960969,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-09",
+      "bbox": [
+        -8.38960969,
+        41.41319493,
+        -8.38901076,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-10",
+      "bbox": [
+        -8.38901076,
+        41.41319493,
+        -8.38841184,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-11",
+      "bbox": [
+        -8.38841184,
+        41.41319493,
+        -8.38781292,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-12",
+      "bbox": [
+        -8.38781292,
+        41.41319493,
+        -8.38721399,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-13",
+      "bbox": [
+        -8.38721399,
+        41.41319493,
+        -8.38661507,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-14",
+      "bbox": [
+        -8.38661507,
+        41.41319493,
+        -8.38601614,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-15",
+      "bbox": [
+        -8.38601614,
+        41.41319493,
+        -8.38541722,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-16",
+      "bbox": [
+        -8.38541722,
+        41.41319493,
+        -8.3848183,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-17",
+      "bbox": [
+        -8.3848183,
+        41.41319493,
+        -8.38421937,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-18",
+      "bbox": [
+        -8.38421937,
+        41.41319493,
+        -8.38362045,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-19",
+      "bbox": [
+        -8.38362045,
+        41.41319493,
+        -8.38302153,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-06-20",
+      "bbox": [
+        -8.38302153,
+        41.41319493,
+        -8.383,
+        41.41364409
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-00",
+      "bbox": [
+        -8.395,
+        41.41364409,
+        -8.39440108,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-01",
+      "bbox": [
+        -8.39440108,
+        41.41364409,
+        -8.39380215,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-02",
+      "bbox": [
+        -8.39380215,
+        41.41364409,
+        -8.39320323,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-03",
+      "bbox": [
+        -8.39320323,
+        41.41364409,
+        -8.39260431,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-04",
+      "bbox": [
+        -8.39260431,
+        41.41364409,
+        -8.39200538,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-05",
+      "bbox": [
+        -8.39200538,
+        41.41364409,
+        -8.39140646,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-06",
+      "bbox": [
+        -8.39140646,
+        41.41364409,
+        -8.39080753,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-07",
+      "bbox": [
+        -8.39080753,
+        41.41364409,
+        -8.39020861,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-08",
+      "bbox": [
+        -8.39020861,
+        41.41364409,
+        -8.38960969,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-09",
+      "bbox": [
+        -8.38960969,
+        41.41364409,
+        -8.38901076,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-10",
+      "bbox": [
+        -8.38901076,
+        41.41364409,
+        -8.38841184,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-11",
+      "bbox": [
+        -8.38841184,
+        41.41364409,
+        -8.38781292,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-12",
+      "bbox": [
+        -8.38781292,
+        41.41364409,
+        -8.38721399,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-13",
+      "bbox": [
+        -8.38721399,
+        41.41364409,
+        -8.38661507,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-14",
+      "bbox": [
+        -8.38661507,
+        41.41364409,
+        -8.38601614,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-15",
+      "bbox": [
+        -8.38601614,
+        41.41364409,
+        -8.38541722,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-16",
+      "bbox": [
+        -8.38541722,
+        41.41364409,
+        -8.3848183,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-17",
+      "bbox": [
+        -8.3848183,
+        41.41364409,
+        -8.38421937,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-18",
+      "bbox": [
+        -8.38421937,
+        41.41364409,
+        -8.38362045,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-19",
+      "bbox": [
+        -8.38362045,
+        41.41364409,
+        -8.38302153,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-07-20",
+      "bbox": [
+        -8.38302153,
+        41.41364409,
+        -8.383,
+        41.41409324
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-00",
+      "bbox": [
+        -8.395,
+        41.41409324,
+        -8.39440108,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-01",
+      "bbox": [
+        -8.39440108,
+        41.41409324,
+        -8.39380215,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-02",
+      "bbox": [
+        -8.39380215,
+        41.41409324,
+        -8.39320323,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-03",
+      "bbox": [
+        -8.39320323,
+        41.41409324,
+        -8.39260431,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-04",
+      "bbox": [
+        -8.39260431,
+        41.41409324,
+        -8.39200538,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-05",
+      "bbox": [
+        -8.39200538,
+        41.41409324,
+        -8.39140646,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-06",
+      "bbox": [
+        -8.39140646,
+        41.41409324,
+        -8.39080753,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-07",
+      "bbox": [
+        -8.39080753,
+        41.41409324,
+        -8.39020861,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-08",
+      "bbox": [
+        -8.39020861,
+        41.41409324,
+        -8.38960969,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-09",
+      "bbox": [
+        -8.38960969,
+        41.41409324,
+        -8.38901076,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-10",
+      "bbox": [
+        -8.38901076,
+        41.41409324,
+        -8.38841184,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-11",
+      "bbox": [
+        -8.38841184,
+        41.41409324,
+        -8.38781292,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-12",
+      "bbox": [
+        -8.38781292,
+        41.41409324,
+        -8.38721399,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-13",
+      "bbox": [
+        -8.38721399,
+        41.41409324,
+        -8.38661507,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-14",
+      "bbox": [
+        -8.38661507,
+        41.41409324,
+        -8.38601614,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-15",
+      "bbox": [
+        -8.38601614,
+        41.41409324,
+        -8.38541722,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-16",
+      "bbox": [
+        -8.38541722,
+        41.41409324,
+        -8.3848183,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-17",
+      "bbox": [
+        -8.3848183,
+        41.41409324,
+        -8.38421937,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-18",
+      "bbox": [
+        -8.38421937,
+        41.41409324,
+        -8.38362045,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-19",
+      "bbox": [
+        -8.38362045,
+        41.41409324,
+        -8.38302153,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-08-20",
+      "bbox": [
+        -8.38302153,
+        41.41409324,
+        -8.383,
+        41.4145424
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-00",
+      "bbox": [
+        -8.395,
+        41.4145424,
+        -8.39440108,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-01",
+      "bbox": [
+        -8.39440108,
+        41.4145424,
+        -8.39380215,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-02",
+      "bbox": [
+        -8.39380215,
+        41.4145424,
+        -8.39320323,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-03",
+      "bbox": [
+        -8.39320323,
+        41.4145424,
+        -8.39260431,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-04",
+      "bbox": [
+        -8.39260431,
+        41.4145424,
+        -8.39200538,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-05",
+      "bbox": [
+        -8.39200538,
+        41.4145424,
+        -8.39140646,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-06",
+      "bbox": [
+        -8.39140646,
+        41.4145424,
+        -8.39080753,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-07",
+      "bbox": [
+        -8.39080753,
+        41.4145424,
+        -8.39020861,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-08",
+      "bbox": [
+        -8.39020861,
+        41.4145424,
+        -8.38960969,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-09",
+      "bbox": [
+        -8.38960969,
+        41.4145424,
+        -8.38901076,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-10",
+      "bbox": [
+        -8.38901076,
+        41.4145424,
+        -8.38841184,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-11",
+      "bbox": [
+        -8.38841184,
+        41.4145424,
+        -8.38781292,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-12",
+      "bbox": [
+        -8.38781292,
+        41.4145424,
+        -8.38721399,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-13",
+      "bbox": [
+        -8.38721399,
+        41.4145424,
+        -8.38661507,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-14",
+      "bbox": [
+        -8.38661507,
+        41.4145424,
+        -8.38601614,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-15",
+      "bbox": [
+        -8.38601614,
+        41.4145424,
+        -8.38541722,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-16",
+      "bbox": [
+        -8.38541722,
+        41.4145424,
+        -8.3848183,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-17",
+      "bbox": [
+        -8.3848183,
+        41.4145424,
+        -8.38421937,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-18",
+      "bbox": [
+        -8.38421937,
+        41.4145424,
+        -8.38362045,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-19",
+      "bbox": [
+        -8.38362045,
+        41.4145424,
+        -8.38302153,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-09-20",
+      "bbox": [
+        -8.38302153,
+        41.4145424,
+        -8.383,
+        41.41499156
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-00",
+      "bbox": [
+        -8.395,
+        41.41499156,
+        -8.39440108,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-01",
+      "bbox": [
+        -8.39440108,
+        41.41499156,
+        -8.39380215,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-02",
+      "bbox": [
+        -8.39380215,
+        41.41499156,
+        -8.39320323,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-03",
+      "bbox": [
+        -8.39320323,
+        41.41499156,
+        -8.39260431,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-04",
+      "bbox": [
+        -8.39260431,
+        41.41499156,
+        -8.39200538,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-05",
+      "bbox": [
+        -8.39200538,
+        41.41499156,
+        -8.39140646,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-06",
+      "bbox": [
+        -8.39140646,
+        41.41499156,
+        -8.39080753,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-07",
+      "bbox": [
+        -8.39080753,
+        41.41499156,
+        -8.39020861,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-08",
+      "bbox": [
+        -8.39020861,
+        41.41499156,
+        -8.38960969,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-09",
+      "bbox": [
+        -8.38960969,
+        41.41499156,
+        -8.38901076,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-10",
+      "bbox": [
+        -8.38901076,
+        41.41499156,
+        -8.38841184,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-11",
+      "bbox": [
+        -8.38841184,
+        41.41499156,
+        -8.38781292,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-12",
+      "bbox": [
+        -8.38781292,
+        41.41499156,
+        -8.38721399,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-13",
+      "bbox": [
+        -8.38721399,
+        41.41499156,
+        -8.38661507,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-14",
+      "bbox": [
+        -8.38661507,
+        41.41499156,
+        -8.38601614,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-15",
+      "bbox": [
+        -8.38601614,
+        41.41499156,
+        -8.38541722,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-16",
+      "bbox": [
+        -8.38541722,
+        41.41499156,
+        -8.3848183,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-17",
+      "bbox": [
+        -8.3848183,
+        41.41499156,
+        -8.38421937,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-18",
+      "bbox": [
+        -8.38421937,
+        41.41499156,
+        -8.38362045,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-19",
+      "bbox": [
+        -8.38362045,
+        41.41499156,
+        -8.38302153,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-10-20",
+      "bbox": [
+        -8.38302153,
+        41.41499156,
+        -8.383,
+        41.41544071
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-00",
+      "bbox": [
+        -8.395,
+        41.41544071,
+        -8.39440108,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-01",
+      "bbox": [
+        -8.39440108,
+        41.41544071,
+        -8.39380215,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-02",
+      "bbox": [
+        -8.39380215,
+        41.41544071,
+        -8.39320323,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-03",
+      "bbox": [
+        -8.39320323,
+        41.41544071,
+        -8.39260431,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-04",
+      "bbox": [
+        -8.39260431,
+        41.41544071,
+        -8.39200538,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-05",
+      "bbox": [
+        -8.39200538,
+        41.41544071,
+        -8.39140646,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-06",
+      "bbox": [
+        -8.39140646,
+        41.41544071,
+        -8.39080753,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-07",
+      "bbox": [
+        -8.39080753,
+        41.41544071,
+        -8.39020861,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-08",
+      "bbox": [
+        -8.39020861,
+        41.41544071,
+        -8.38960969,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-09",
+      "bbox": [
+        -8.38960969,
+        41.41544071,
+        -8.38901076,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-10",
+      "bbox": [
+        -8.38901076,
+        41.41544071,
+        -8.38841184,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-11",
+      "bbox": [
+        -8.38841184,
+        41.41544071,
+        -8.38781292,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-12",
+      "bbox": [
+        -8.38781292,
+        41.41544071,
+        -8.38721399,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-13",
+      "bbox": [
+        -8.38721399,
+        41.41544071,
+        -8.38661507,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-14",
+      "bbox": [
+        -8.38661507,
+        41.41544071,
+        -8.38601614,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-15",
+      "bbox": [
+        -8.38601614,
+        41.41544071,
+        -8.38541722,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-16",
+      "bbox": [
+        -8.38541722,
+        41.41544071,
+        -8.3848183,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-17",
+      "bbox": [
+        -8.3848183,
+        41.41544071,
+        -8.38421937,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-18",
+      "bbox": [
+        -8.38421937,
+        41.41544071,
+        -8.38362045,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-19",
+      "bbox": [
+        -8.38362045,
+        41.41544071,
+        -8.38302153,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-11-20",
+      "bbox": [
+        -8.38302153,
+        41.41544071,
+        -8.383,
+        41.41588987
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-00",
+      "bbox": [
+        -8.395,
+        41.41588987,
+        -8.39440108,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-01",
+      "bbox": [
+        -8.39440108,
+        41.41588987,
+        -8.39380215,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-02",
+      "bbox": [
+        -8.39380215,
+        41.41588987,
+        -8.39320323,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-03",
+      "bbox": [
+        -8.39320323,
+        41.41588987,
+        -8.39260431,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-04",
+      "bbox": [
+        -8.39260431,
+        41.41588987,
+        -8.39200538,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-05",
+      "bbox": [
+        -8.39200538,
+        41.41588987,
+        -8.39140646,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-06",
+      "bbox": [
+        -8.39140646,
+        41.41588987,
+        -8.39080753,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-07",
+      "bbox": [
+        -8.39080753,
+        41.41588987,
+        -8.39020861,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-08",
+      "bbox": [
+        -8.39020861,
+        41.41588987,
+        -8.38960969,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-09",
+      "bbox": [
+        -8.38960969,
+        41.41588987,
+        -8.38901076,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-10",
+      "bbox": [
+        -8.38901076,
+        41.41588987,
+        -8.38841184,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-11",
+      "bbox": [
+        -8.38841184,
+        41.41588987,
+        -8.38781292,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-12",
+      "bbox": [
+        -8.38781292,
+        41.41588987,
+        -8.38721399,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-13",
+      "bbox": [
+        -8.38721399,
+        41.41588987,
+        -8.38661507,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-14",
+      "bbox": [
+        -8.38661507,
+        41.41588987,
+        -8.38601614,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-15",
+      "bbox": [
+        -8.38601614,
+        41.41588987,
+        -8.38541722,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-16",
+      "bbox": [
+        -8.38541722,
+        41.41588987,
+        -8.3848183,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-17",
+      "bbox": [
+        -8.3848183,
+        41.41588987,
+        -8.38421937,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-18",
+      "bbox": [
+        -8.38421937,
+        41.41588987,
+        -8.38362045,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-19",
+      "bbox": [
+        -8.38362045,
+        41.41588987,
+        -8.38302153,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-12-20",
+      "bbox": [
+        -8.38302153,
+        41.41588987,
+        -8.383,
+        41.41633902
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-00",
+      "bbox": [
+        -8.395,
+        41.41633902,
+        -8.39440108,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-01",
+      "bbox": [
+        -8.39440108,
+        41.41633902,
+        -8.39380215,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-02",
+      "bbox": [
+        -8.39380215,
+        41.41633902,
+        -8.39320323,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-03",
+      "bbox": [
+        -8.39320323,
+        41.41633902,
+        -8.39260431,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-04",
+      "bbox": [
+        -8.39260431,
+        41.41633902,
+        -8.39200538,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-05",
+      "bbox": [
+        -8.39200538,
+        41.41633902,
+        -8.39140646,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-06",
+      "bbox": [
+        -8.39140646,
+        41.41633902,
+        -8.39080753,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-07",
+      "bbox": [
+        -8.39080753,
+        41.41633902,
+        -8.39020861,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-08",
+      "bbox": [
+        -8.39020861,
+        41.41633902,
+        -8.38960969,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-09",
+      "bbox": [
+        -8.38960969,
+        41.41633902,
+        -8.38901076,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-10",
+      "bbox": [
+        -8.38901076,
+        41.41633902,
+        -8.38841184,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-11",
+      "bbox": [
+        -8.38841184,
+        41.41633902,
+        -8.38781292,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-12",
+      "bbox": [
+        -8.38781292,
+        41.41633902,
+        -8.38721399,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-13",
+      "bbox": [
+        -8.38721399,
+        41.41633902,
+        -8.38661507,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-14",
+      "bbox": [
+        -8.38661507,
+        41.41633902,
+        -8.38601614,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-15",
+      "bbox": [
+        -8.38601614,
+        41.41633902,
+        -8.38541722,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-16",
+      "bbox": [
+        -8.38541722,
+        41.41633902,
+        -8.3848183,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-17",
+      "bbox": [
+        -8.3848183,
+        41.41633902,
+        -8.38421937,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-18",
+      "bbox": [
+        -8.38421937,
+        41.41633902,
+        -8.38362045,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-19",
+      "bbox": [
+        -8.38362045,
+        41.41633902,
+        -8.38302153,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-13-20",
+      "bbox": [
+        -8.38302153,
+        41.41633902,
+        -8.383,
+        41.41678818
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-00",
+      "bbox": [
+        -8.395,
+        41.41678818,
+        -8.39440108,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-01",
+      "bbox": [
+        -8.39440108,
+        41.41678818,
+        -8.39380215,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-02",
+      "bbox": [
+        -8.39380215,
+        41.41678818,
+        -8.39320323,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-03",
+      "bbox": [
+        -8.39320323,
+        41.41678818,
+        -8.39260431,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-04",
+      "bbox": [
+        -8.39260431,
+        41.41678818,
+        -8.39200538,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-05",
+      "bbox": [
+        -8.39200538,
+        41.41678818,
+        -8.39140646,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-06",
+      "bbox": [
+        -8.39140646,
+        41.41678818,
+        -8.39080753,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-07",
+      "bbox": [
+        -8.39080753,
+        41.41678818,
+        -8.39020861,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-08",
+      "bbox": [
+        -8.39020861,
+        41.41678818,
+        -8.38960969,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-09",
+      "bbox": [
+        -8.38960969,
+        41.41678818,
+        -8.38901076,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-10",
+      "bbox": [
+        -8.38901076,
+        41.41678818,
+        -8.38841184,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-11",
+      "bbox": [
+        -8.38841184,
+        41.41678818,
+        -8.38781292,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-12",
+      "bbox": [
+        -8.38781292,
+        41.41678818,
+        -8.38721399,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-13",
+      "bbox": [
+        -8.38721399,
+        41.41678818,
+        -8.38661507,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-14",
+      "bbox": [
+        -8.38661507,
+        41.41678818,
+        -8.38601614,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-15",
+      "bbox": [
+        -8.38601614,
+        41.41678818,
+        -8.38541722,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-16",
+      "bbox": [
+        -8.38541722,
+        41.41678818,
+        -8.3848183,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-17",
+      "bbox": [
+        -8.3848183,
+        41.41678818,
+        -8.38421937,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-18",
+      "bbox": [
+        -8.38421937,
+        41.41678818,
+        -8.38362045,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-19",
+      "bbox": [
+        -8.38362045,
+        41.41678818,
+        -8.38302153,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-14-20",
+      "bbox": [
+        -8.38302153,
+        41.41678818,
+        -8.383,
+        41.41723733
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-00",
+      "bbox": [
+        -8.395,
+        41.41723733,
+        -8.39440108,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-01",
+      "bbox": [
+        -8.39440108,
+        41.41723733,
+        -8.39380215,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-02",
+      "bbox": [
+        -8.39380215,
+        41.41723733,
+        -8.39320323,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-03",
+      "bbox": [
+        -8.39320323,
+        41.41723733,
+        -8.39260431,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-04",
+      "bbox": [
+        -8.39260431,
+        41.41723733,
+        -8.39200538,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-05",
+      "bbox": [
+        -8.39200538,
+        41.41723733,
+        -8.39140646,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-06",
+      "bbox": [
+        -8.39140646,
+        41.41723733,
+        -8.39080753,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-07",
+      "bbox": [
+        -8.39080753,
+        41.41723733,
+        -8.39020861,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-08",
+      "bbox": [
+        -8.39020861,
+        41.41723733,
+        -8.38960969,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-09",
+      "bbox": [
+        -8.38960969,
+        41.41723733,
+        -8.38901076,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-10",
+      "bbox": [
+        -8.38901076,
+        41.41723733,
+        -8.38841184,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-11",
+      "bbox": [
+        -8.38841184,
+        41.41723733,
+        -8.38781292,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-12",
+      "bbox": [
+        -8.38781292,
+        41.41723733,
+        -8.38721399,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-13",
+      "bbox": [
+        -8.38721399,
+        41.41723733,
+        -8.38661507,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-14",
+      "bbox": [
+        -8.38661507,
+        41.41723733,
+        -8.38601614,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-15",
+      "bbox": [
+        -8.38601614,
+        41.41723733,
+        -8.38541722,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-16",
+      "bbox": [
+        -8.38541722,
+        41.41723733,
+        -8.3848183,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-17",
+      "bbox": [
+        -8.3848183,
+        41.41723733,
+        -8.38421937,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-18",
+      "bbox": [
+        -8.38421937,
+        41.41723733,
+        -8.38362045,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-19",
+      "bbox": [
+        -8.38362045,
+        41.41723733,
+        -8.38302153,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-15-20",
+      "bbox": [
+        -8.38302153,
+        41.41723733,
+        -8.383,
+        41.41768649
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-00",
+      "bbox": [
+        -8.395,
+        41.41768649,
+        -8.39440108,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-01",
+      "bbox": [
+        -8.39440108,
+        41.41768649,
+        -8.39380215,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-02",
+      "bbox": [
+        -8.39380215,
+        41.41768649,
+        -8.39320323,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-03",
+      "bbox": [
+        -8.39320323,
+        41.41768649,
+        -8.39260431,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-04",
+      "bbox": [
+        -8.39260431,
+        41.41768649,
+        -8.39200538,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-05",
+      "bbox": [
+        -8.39200538,
+        41.41768649,
+        -8.39140646,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-06",
+      "bbox": [
+        -8.39140646,
+        41.41768649,
+        -8.39080753,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-07",
+      "bbox": [
+        -8.39080753,
+        41.41768649,
+        -8.39020861,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-08",
+      "bbox": [
+        -8.39020861,
+        41.41768649,
+        -8.38960969,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-09",
+      "bbox": [
+        -8.38960969,
+        41.41768649,
+        -8.38901076,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-10",
+      "bbox": [
+        -8.38901076,
+        41.41768649,
+        -8.38841184,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-11",
+      "bbox": [
+        -8.38841184,
+        41.41768649,
+        -8.38781292,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-12",
+      "bbox": [
+        -8.38781292,
+        41.41768649,
+        -8.38721399,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-13",
+      "bbox": [
+        -8.38721399,
+        41.41768649,
+        -8.38661507,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-14",
+      "bbox": [
+        -8.38661507,
+        41.41768649,
+        -8.38601614,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-15",
+      "bbox": [
+        -8.38601614,
+        41.41768649,
+        -8.38541722,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-16",
+      "bbox": [
+        -8.38541722,
+        41.41768649,
+        -8.3848183,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-17",
+      "bbox": [
+        -8.3848183,
+        41.41768649,
+        -8.38421937,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-18",
+      "bbox": [
+        -8.38421937,
+        41.41768649,
+        -8.38362045,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-19",
+      "bbox": [
+        -8.38362045,
+        41.41768649,
+        -8.38302153,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-16-20",
+      "bbox": [
+        -8.38302153,
+        41.41768649,
+        -8.383,
+        41.41813564
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-00",
+      "bbox": [
+        -8.395,
+        41.41813564,
+        -8.39440108,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-01",
+      "bbox": [
+        -8.39440108,
+        41.41813564,
+        -8.39380215,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-02",
+      "bbox": [
+        -8.39380215,
+        41.41813564,
+        -8.39320323,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-03",
+      "bbox": [
+        -8.39320323,
+        41.41813564,
+        -8.39260431,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-04",
+      "bbox": [
+        -8.39260431,
+        41.41813564,
+        -8.39200538,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-05",
+      "bbox": [
+        -8.39200538,
+        41.41813564,
+        -8.39140646,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-06",
+      "bbox": [
+        -8.39140646,
+        41.41813564,
+        -8.39080753,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-07",
+      "bbox": [
+        -8.39080753,
+        41.41813564,
+        -8.39020861,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-08",
+      "bbox": [
+        -8.39020861,
+        41.41813564,
+        -8.38960969,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-09",
+      "bbox": [
+        -8.38960969,
+        41.41813564,
+        -8.38901076,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-10",
+      "bbox": [
+        -8.38901076,
+        41.41813564,
+        -8.38841184,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-11",
+      "bbox": [
+        -8.38841184,
+        41.41813564,
+        -8.38781292,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-12",
+      "bbox": [
+        -8.38781292,
+        41.41813564,
+        -8.38721399,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-13",
+      "bbox": [
+        -8.38721399,
+        41.41813564,
+        -8.38661507,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-14",
+      "bbox": [
+        -8.38661507,
+        41.41813564,
+        -8.38601614,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-15",
+      "bbox": [
+        -8.38601614,
+        41.41813564,
+        -8.38541722,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-16",
+      "bbox": [
+        -8.38541722,
+        41.41813564,
+        -8.3848183,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-17",
+      "bbox": [
+        -8.3848183,
+        41.41813564,
+        -8.38421937,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-18",
+      "bbox": [
+        -8.38421937,
+        41.41813564,
+        -8.38362045,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-19",
+      "bbox": [
+        -8.38362045,
+        41.41813564,
+        -8.38302153,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-17-20",
+      "bbox": [
+        -8.38302153,
+        41.41813564,
+        -8.383,
+        41.4185848
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-00",
+      "bbox": [
+        -8.395,
+        41.4185848,
+        -8.39440108,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-01",
+      "bbox": [
+        -8.39440108,
+        41.4185848,
+        -8.39380215,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-02",
+      "bbox": [
+        -8.39380215,
+        41.4185848,
+        -8.39320323,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-03",
+      "bbox": [
+        -8.39320323,
+        41.4185848,
+        -8.39260431,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-04",
+      "bbox": [
+        -8.39260431,
+        41.4185848,
+        -8.39200538,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-05",
+      "bbox": [
+        -8.39200538,
+        41.4185848,
+        -8.39140646,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-06",
+      "bbox": [
+        -8.39140646,
+        41.4185848,
+        -8.39080753,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-07",
+      "bbox": [
+        -8.39080753,
+        41.4185848,
+        -8.39020861,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-08",
+      "bbox": [
+        -8.39020861,
+        41.4185848,
+        -8.38960969,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-09",
+      "bbox": [
+        -8.38960969,
+        41.4185848,
+        -8.38901076,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-10",
+      "bbox": [
+        -8.38901076,
+        41.4185848,
+        -8.38841184,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-11",
+      "bbox": [
+        -8.38841184,
+        41.4185848,
+        -8.38781292,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-12",
+      "bbox": [
+        -8.38781292,
+        41.4185848,
+        -8.38721399,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-13",
+      "bbox": [
+        -8.38721399,
+        41.4185848,
+        -8.38661507,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-14",
+      "bbox": [
+        -8.38661507,
+        41.4185848,
+        -8.38601614,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-15",
+      "bbox": [
+        -8.38601614,
+        41.4185848,
+        -8.38541722,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-16",
+      "bbox": [
+        -8.38541722,
+        41.4185848,
+        -8.3848183,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-17",
+      "bbox": [
+        -8.3848183,
+        41.4185848,
+        -8.38421937,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-18",
+      "bbox": [
+        -8.38421937,
+        41.4185848,
+        -8.38362045,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-19",
+      "bbox": [
+        -8.38362045,
+        41.4185848,
+        -8.38302153,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-18-20",
+      "bbox": [
+        -8.38302153,
+        41.4185848,
+        -8.383,
+        41.41903396
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-00",
+      "bbox": [
+        -8.395,
+        41.41903396,
+        -8.39440108,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-01",
+      "bbox": [
+        -8.39440108,
+        41.41903396,
+        -8.39380215,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-02",
+      "bbox": [
+        -8.39380215,
+        41.41903396,
+        -8.39320323,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-03",
+      "bbox": [
+        -8.39320323,
+        41.41903396,
+        -8.39260431,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-04",
+      "bbox": [
+        -8.39260431,
+        41.41903396,
+        -8.39200538,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-05",
+      "bbox": [
+        -8.39200538,
+        41.41903396,
+        -8.39140646,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-06",
+      "bbox": [
+        -8.39140646,
+        41.41903396,
+        -8.39080753,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-07",
+      "bbox": [
+        -8.39080753,
+        41.41903396,
+        -8.39020861,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-08",
+      "bbox": [
+        -8.39020861,
+        41.41903396,
+        -8.38960969,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-09",
+      "bbox": [
+        -8.38960969,
+        41.41903396,
+        -8.38901076,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-10",
+      "bbox": [
+        -8.38901076,
+        41.41903396,
+        -8.38841184,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-11",
+      "bbox": [
+        -8.38841184,
+        41.41903396,
+        -8.38781292,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-12",
+      "bbox": [
+        -8.38781292,
+        41.41903396,
+        -8.38721399,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-13",
+      "bbox": [
+        -8.38721399,
+        41.41903396,
+        -8.38661507,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-14",
+      "bbox": [
+        -8.38661507,
+        41.41903396,
+        -8.38601614,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-15",
+      "bbox": [
+        -8.38601614,
+        41.41903396,
+        -8.38541722,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-16",
+      "bbox": [
+        -8.38541722,
+        41.41903396,
+        -8.3848183,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-17",
+      "bbox": [
+        -8.3848183,
+        41.41903396,
+        -8.38421937,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-18",
+      "bbox": [
+        -8.38421937,
+        41.41903396,
+        -8.38362045,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-19",
+      "bbox": [
+        -8.38362045,
+        41.41903396,
+        -8.38302153,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-19-20",
+      "bbox": [
+        -8.38302153,
+        41.41903396,
+        -8.383,
+        41.41948311
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-00",
+      "bbox": [
+        -8.395,
+        41.41948311,
+        -8.39440108,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-01",
+      "bbox": [
+        -8.39440108,
+        41.41948311,
+        -8.39380215,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-02",
+      "bbox": [
+        -8.39380215,
+        41.41948311,
+        -8.39320323,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-03",
+      "bbox": [
+        -8.39320323,
+        41.41948311,
+        -8.39260431,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-04",
+      "bbox": [
+        -8.39260431,
+        41.41948311,
+        -8.39200538,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-05",
+      "bbox": [
+        -8.39200538,
+        41.41948311,
+        -8.39140646,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-06",
+      "bbox": [
+        -8.39140646,
+        41.41948311,
+        -8.39080753,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-07",
+      "bbox": [
+        -8.39080753,
+        41.41948311,
+        -8.39020861,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-08",
+      "bbox": [
+        -8.39020861,
+        41.41948311,
+        -8.38960969,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-09",
+      "bbox": [
+        -8.38960969,
+        41.41948311,
+        -8.38901076,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-10",
+      "bbox": [
+        -8.38901076,
+        41.41948311,
+        -8.38841184,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-11",
+      "bbox": [
+        -8.38841184,
+        41.41948311,
+        -8.38781292,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-12",
+      "bbox": [
+        -8.38781292,
+        41.41948311,
+        -8.38721399,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-13",
+      "bbox": [
+        -8.38721399,
+        41.41948311,
+        -8.38661507,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-14",
+      "bbox": [
+        -8.38661507,
+        41.41948311,
+        -8.38601614,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-15",
+      "bbox": [
+        -8.38601614,
+        41.41948311,
+        -8.38541722,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-16",
+      "bbox": [
+        -8.38541722,
+        41.41948311,
+        -8.3848183,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-17",
+      "bbox": [
+        -8.3848183,
+        41.41948311,
+        -8.38421937,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-18",
+      "bbox": [
+        -8.38421937,
+        41.41948311,
+        -8.38362045,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-19",
+      "bbox": [
+        -8.38362045,
+        41.41948311,
+        -8.38302153,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    },
+    {
+      "id": "P-20-20",
+      "bbox": [
+        -8.38302153,
+        41.41948311,
+        -8.383,
+        41.4195
+      ],
+      "street_photo_status": "not_verified",
+      "image_ids": []
+    }
+  ]
+}
