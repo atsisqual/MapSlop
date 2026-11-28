@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-28",
+  "bbox": [
+    -8.395,
+    41.4105,
+    -8.383,
+    41.4195
+  ],
+  "method": "Executed live API metadata queries and inspected heritage pages. No downloaded image bytes. Do not treat a nearby API result as verified individual facade coverage.",
+  "kartaview": {
+    "license_url": "https://kartaview.org/terms",
+    "api": "https://api.kartaview.org/2.0/photo/",
+    "queries": [
+      {
+        "lat": 41.4117,
+        "lng": -8.393,
+        "radius": 500,
+        "count": 3,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.4117,
+        "lng": -8.389,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.4117,
+        "lng": -8.385,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.415,
+        "lng": -8.393,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.415,
+        "lng": -8.389,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.415,
+        "lng": -8.385,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.4183,
+        "lng": -8.393,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.4183,
+        "lng": -8.389,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      },
+      {
+        "lat": 41.4183,
+        "lng": -8.385,
+        "radius": 500,
+        "count": 0,
+        "inside_pilot": 0,
+        "hasMoreData": false
+      }
+    ],
+    "bbox_query": {
+      "lat": 41.415,
+      "lng": -8.389,
+      "zoomLevel": 17,
+      "nwLat": 41.4195,
+      "nwLng": -8.395,
+      "seLat": 41.4105,
+      "seLng": -8.383,
+      "count": 0,
+      "hasMoreData": false
+    },
+    "positive_control": {
+      "lat": 41.4425,
+      "lng": -8.295,
+      "radius": 500,
+      "count": 2
+    },
+    "outside_pilot": [
+      {
+        "id": "24777323",
+        "lat": 41.407388,
+        "lng": -8.394721,
+        "sequence": "66924"
+      },
+      {
+        "id": "472064873",
+        "lat": 41.407455,
+        "lng": -8.394535,
+        "sequence": "1928801"
+      },
+      {
+        "id": "1318566565",
+        "lat": 41.407475,
+        "lng": -8.394593,
+        "sequence": "3646697"
+      }
+    ],
+    "sequence_bbox_queries": [
+      {
+        "sequenceId": "66924",
+        "page": 1,
+        "itemsPerPage": 150,
+        "count": 0,
+        "hasMoreData": false
+      },
+      {
+        "sequenceId": "1928801",
+        "page": 1,
+        "itemsPerPage": 150,
+        "count": 0,
+        "hasMoreData": false
+      },
+      {
+        "sequenceId": "3646697",
+        "page": 1,
+        "itemsPerPage": 150,
+        "count": 0,
+        "hasMoreData": false
+      }
+    ],
+    "inside_pilot": 0
+  },
+  "mapillary": {
+    "run": 46136413215,
+    "log_summary": {
+      "pilot": 0,
+      "controls": {
+        "famalicao_centro": 1177
+      },
+      "positive_control": true
+    }
+  },
+  "commons": {
+    "center": [
+      41.41501,
+      -8.38809
+    ],
+    "radii_m": [
+      1000,
+      1500
+    ],
+    "geosearch_file_namespace": 6,
+    "returned": 0,
+    "note": "Only geotagged file search; non-geotagged material might exist.",
+    "outside_pilot": "https://commons.wikimedia.org/wiki/Category:Ponte_de_Serves"
+  },
+  "openverse": {
+    "query": "Pedome",
+    "count": 4,
+    "possible": [
+      {
+        "title": "Pedome (15)",
+        "creator": "Paulo Rocha",
+        "date": "2009-09-20",
+        "url": "https://www.flickr.com/photos/portugalacores/5310048264",
+        "license_index": "CC BY-NC-SA",
+        "status": "location_and_subject_unverified; noncommercial restriction; not acquired"
+      }
+    ]
+  },
+  "local_photo_candidates": [
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/igreja-paroquial-de-pedome",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636060837.jpg",
+      "osm_id": 149406360,
+      "kind": "building",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/escola-primaria-de-pedome",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636061928.jpg",
+      "osm_id": null,
+      "kind": "building",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/capela-senhor-da-agonia-e-da-boa-morte",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636060886.jpg",
+      "osm_id": null,
+      "kind": "building",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/alminhas-do-senhor-da-boa-morte",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636062062.jpg",
+      "osm_id": null,
+      "kind": "monument",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/cruzeiro-de-pedome",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636062281.jpg",
+      "osm_id": null,
+      "kind": "monument",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/parque-lazer-calca-ferros",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636060638.jpg",
+      "osm_id": null,
+      "kind": "landscape",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/freguesia/locais-a-visitar/ponte-de-serves",
+      "image_url": "https://www.jf-pedome.pt/images/poi/foto_1636062522.jpg",
+      "osm_id": 172903681,
+      "kind": "bridge_outside_pilot",
+      "license": "permission_required",
+      "terms": "https://www.jf-pedome.pt/termosecondicoes",
+      "status": "url_observed_not_downloaded",
+      "facade_visibility": "unreviewed"
+    },
+    {
+      "page": "https://www.jf-pedome.pt/autarquia/noticias/5-inauguracao_capela_senhor_da_agonia_e_boa_morte",
+      "image_url": "https://www.jf-pedome.pt/images/autarquia/noticias/5/imagem_5.jpeg",
+      "kind": "event_photo_unreviewed",
+      "license": "permission_required",
+      "status": "url_observed_not_downloaded"
+    }
+  ],
+  "local_pages_without_poi_image": [
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/casa-da-ponte",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/casa-da-quinta-da-ponte-serves",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/casa-da-venda-nova",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/casa-sousa",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/fabrica-do-caido",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/marco-da-casa-de-braganca-de-monte-queimado",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/moinho-da-casa-da-ponte",
+    "https://www.jf-pedome.pt/freguesia/locais-a-visitar/nora-roldana-ou-sarilho-de-pedome"
+  ],
+  "other_candidate_catalogues": [
+    "https://famalicaoid.org/",
+    "https://arquivoalbertosampaio.org/details?id=101205",
+    "https://arquivoalbertosampaio.org/details?id=101210"
+  ],
+  "new_licensed_facade_files": 0,
+  "verified_building_facades": 0,
+  "authorization_contact": "junta.pedome@sapo.pt"
+}

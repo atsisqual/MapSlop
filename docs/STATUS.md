@@ -1,5 +1,8 @@
 # Estado do projeto
 
+## Recolha de fachadas — execução 2026-11-28
+KartaView: 9 sondas sobrepostas de 500 m + consulta bbox e 3 sequências filtradas; 0 frames dentro do piloto, 3 fora; controlo Guimarães devolveu 2. Mapillary run 46136413215: 0 piloto, 1177 Famalicão centro (controlo positivo). Commons geosearch 1 km/1,5 km: 0 ficheiros georreferenciados. Openverse: 4 resultados, um possível Pedome de Paulo Rocha (local e objeto não confirmados, NC-SA). Identificadas 8 referências de imagens no site da Junta, sem direitos de armazenamento/reutilização confirmados; termos exigem autorização prévia. Nenhuma fotografia nova de fachada foi descarregada ou incorporada. Relatório factual: data/pedome/references/facade-search-20261128.json. Próximo bloqueio: obter autorização dos titulares e captar fotografias próprias para ruas residenciais; a cobertura continua não verificada.
+
 ## Recolha visual — 2026-11-28
 Dono pediu recolha minuciosa de imagens para processamento posterior. Política alterada de exclusão absoluta por fornecedor para verificação de direitos de cada fonte. Termos Google Earth/Maps e Maps Platform EEE não permitem descarga em massa e certos derivados 3D; nenhuma imagem Google descarregada. Inventário de 18 ortofotos DGT existentes (2025 e histórico) confirmado por metadados de releases, fontes locais candidatas identificadas; fotografias de fachada continuam em falta. Grelha de cobertura inicial e manifesto em data/pedome/references/acquisition-inventory.json. Não declarar cobertura fotográfica sem ficheiros e direitos verificados.
 

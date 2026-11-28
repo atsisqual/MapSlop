@@ -5036,5 +5036,13 @@
       "street_photo_status": "not_verified",
       "image_ids": []
     }
-  ]
+  ],
+  "facade_search": {
+    "report": "facade-search-20261128.json",
+    "kartaview_pilot": 0,
+    "mapillary_pilot": 0,
+    "commons_geosearch_files": 0,
+    "local_image_references": 8,
+    "downloaded": 0
+  }
 }
