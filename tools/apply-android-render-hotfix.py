@@ -23,6 +23,12 @@ patch("const spawn=roadSpawn(null,0,0);","window.mapslop.renderDebug=()=>renderD
 if s.count('renderer.render(scene,camera);')!=2:raise ValueError('Unexpected archived render paths')
 s=s.replace('renderer.render(scene,camera);','renderDiagnosticScene(renderer,scene,camera);')
 entry.write_text(s)
-for name in ("pedome-orthophoto-preview.mjs","pedome-render-diagnostics.mjs"):
+for name in ("pedome-orthophoto-preview.mjs","pedome-render-diagnostics.mjs","pedome-classic-materials.mjs","pedome-selftest.mjs"):
     shutil.copy2(root/name,js/name)
-print("Android render overlay applied; archived TIN, images, buildings and vegetation unchanged")
+person=js/'pedestrians.js'
+s=person.read_text()
+old='const mat = new THREE.MeshStandardNodeMaterial({ metalness: 0 });'
+if s.count(old)!=1: raise ValueError('Unexpected Nairobi pedestrian material')
+person.write_text(s.replace(old,old+'\n  mat.userData.classicPose=pose;mat.userData.classicStride=STRIDE;'))
+shutil.copy2(root/'selftest.html',js.parent/'selftest.html')
+print("Classic default renderer overlay; archived TIN, images, buildings and vegetation unchanged")

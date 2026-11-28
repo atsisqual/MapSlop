@@ -67,3 +67,6 @@ Dados © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), 
 
 ### Isolamento de UV e renderer clássico
 `?ortho=uv` e `?ortho=flat` não carregam imagens; `?ortho=basic` usa MeshBasicNodeMaterial. `?engine=classic&ortho=basic&mips=0` usa o WebGLRenderer clássico verdadeiro, com as mesmas malhas e UV, câmara, controlos e ortofoto; estrada e carro têm materiais simplificados e outros efeitos ocultos. Não confundir `renderer=webgl` (fallback WebGPURenderer) com `engine=classic`. O modo clássico usa sRGB nativo.
+
+### Classic renderer candidate
+Default classic WebGLRenderer, `?engine=webgpu&renderer=webgl` reproduces compatibility path; `?mips=offline` fallback; `selftest.html` comparative GPU report. Visual parity pending physical review.

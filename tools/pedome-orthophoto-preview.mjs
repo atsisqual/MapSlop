@@ -2,13 +2,13 @@ import * as THREE from 'three/webgpu';
 import {configureGroundTexture,isPOT,groundPolicy,loadOfflineTexture,setGroundMap} from './pedome-render-diagnostics.mjs';
 import {uv,vec4} from 'three/tsl';
 import * as Classic from '../vendor/three/build/three.module.js';
+import {classicUVMaterial} from './pedome-classic-materials.mjs';
 import {partitionTin} from './orthophoto-partition.mjs';
 const levels=['far','mid','near'];
 const maxActive={near:8,mid:20};
 export async function installOrthophoto(scene,ground,renderer){
  const query=new URLSearchParams(location.search),mode=query.get('ortho')||'standard';
  const classic=renderer.isWebGLRenderer===true,textured=!['uv','flat'].includes(mode);
- if(classic&&!textured&&mode==='uv')throw Error('UV mode is TSL only; use engine default');
  if(classic&&query.get('srgb')==='0')throw Error('Classic diagnostic uses native sRGB; remove srgb=0');
  if(mode==='0'){
   const group=new THREE.Group();group.name='PrivateOrthophotoGround';group.visible=false;scene.add(group);ground.visible=true;
@@ -43,7 +43,7 @@ export async function installOrthophoto(scene,ground,renderer){
   g.setAttribute('position',new THREE.Float32BufferAttribute(p.positions,3));g.setAttribute('normal',new THREE.Float32BufferAttribute(p.normals,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(p.uv,2));g.setIndex(p.indices);
   const color=new THREE.Color().setHSL(((tile.i*17+tile.j*37)%64)/64,.65,.45);
   let m;
-  if(classic)m=new Classic.MeshBasicMaterial({color:mode==='flat'?color:0xffffff});
+  if(classic)m=mode==='uv'?classicUVMaterial():mode==='standard'?new Classic.MeshStandardMaterial({roughness:.95}):new Classic.MeshBasicMaterial({color:mode==='flat'?color:0xffffff,toneMapped:false,fog:mode!=='flat'});
   else if(mode==='uv'){m=new THREE.MeshBasicNodeMaterial();m.colorNode=vec4(uv(),0,1);m.toneMapped=false;m.fog=false;}
   else if(mode==='flat')m=new THREE.MeshBasicNodeMaterial({color,toneMapped:false,fog:false});
   else if(mode==='basic')m=new THREE.MeshBasicNodeMaterial({toneMapped:false});

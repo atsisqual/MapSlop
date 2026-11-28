@@ -1,5 +1,8 @@
 # Estado do projeto
 
+## Xclipse 920 — classic default (candidato)
+Teste físico reportado pelo dono, 98fd79b: WebGLRenderer clássico limpo; WebGPURenderer forceWebGL ruidoso. A/B isola o caminho de renderização, não prova a causa interna do driver. Default classic, engine=webgpu opt-in; mipmaps GPU normal no classic, offline disponível. Materiais GLSL clássicos adaptados (não equivalência visual pixel-perfect); geometria, colisões, câmara, HUD, edifícios e vegetação preservados. Selftest GPU independente, gradiente e tile real, readPixels, heurística. Three.js 187dev f17eb5d689094a3fbd4cd0d64d54729a48036ce0; tentativa de issue upstream devolveu 403 Resource not accessible by integration. Relato/repro candidato em docs/research/xclipse-threejs-issue.md. CI e novo teste físico pendentes; não promover #46/#48/#42/#45.
+
 ## Android Xclipse — isolamento TSL vs WebGLRenderer clássico
 Teste físico 9e9de28: as quatro variantes de mip/sRGB falharam; ortofoto apresenta cores baralhadas, estrada e carro limpos. Introduzidos ortho=uv (TSL), flat, basic, engine=classic (WebGLRenderer real, material simplificado para estrada/carro, mesma geometria/UV/texture/câmara/física). O fallback WebGL2 do WebGPURenderer não é o renderer clássico. Gates de material e pedidos de rede; CI e teste físico pendentes. Não promover #46/#48.
 

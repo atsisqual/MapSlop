@@ -188,7 +188,9 @@ export const tin = T.kind === 'tin' ? makeTin(T) : null;""")
     s=f.read_text(); s,n=re.subn(r'const TELEPORT_LOCATIONS = Object\.fromEntries\(\[.*?\]\s*\.map\(.*?\)\);',"const TELEPORT_LOCATIONS = {};",s,count=1,flags=re.S); assert n==1; f.write_text(s,encoding='utf-8')
     shutil.copy2(P(__file__).resolve().parent/'pedome-ui.js',out/'js/pedome-ui.js')
     # Minimal world shell keeps upstream rendering, steering, chase camera and collision routines; no Kenya traffic.
-    shutil.copy2(P(__file__).resolve().parent/'pedome-render-diagnostics.mjs',out/'js/pedome-render-diagnostics.mjs')
+    for name in ('pedome-render-diagnostics.mjs','pedome-classic-materials.mjs','pedome-selftest.mjs'):
+        shutil.copy2(P(__file__).resolve().parent/name,out/'js'/name)
+    shutil.copy2(P(__file__).resolve().parent/'selftest.html',out/'selftest.html')
     f=out/'js/ground.js'
     patch(f,"new THREE.MeshStandardMaterial({ map, roughness: 0.95 })","new THREE.MeshStandardNodeMaterial({ map, roughness: 0.95 })")
     patch(f,"  mesh.name = 'ground';","  if(map)setGroundMap(mesh.material,map,renderer);\n  mesh.name = 'ground';")

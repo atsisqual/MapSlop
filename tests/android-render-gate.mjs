@@ -25,7 +25,7 @@ try{
   if(!available){result.skipped='No WebGPU adapter on runner';console.log(result.skipped);}
  }
  if(!result.skipped)for(const [enabled,mips,srgb] of [[true,'offline',true],[true,'0',true],[true,'gpu',false],[true,'gpu',true],[false,'offline',true]]){
-  const url=new URL(base);url.search='';url.searchParams.set('debug','1');url.searchParams.set('mips',mips);if(!srgb)url.searchParams.set('srgb','0');
+  const url=new URL(base);url.search='';url.searchParams.set('debug','1');url.searchParams.set('engine','webgpu');url.searchParams.set('mips',mips);if(!srgb)url.searchParams.set('srgb','0');
   if(!tryWebGPU)url.searchParams.set('renderer','webgl');
   if(!enabled)url.searchParams.set('ortho','0');
   const page=await browser.newPage({viewport:{width:823,height:384},isMobile:true,hasTouch:true,userAgent:'Mozilla/5.0 (Linux; Android 15) AppleWebKit/537.36 Chrome/142.0 Mobile Safari/537.36'});
@@ -78,7 +78,7 @@ try{
   await page.close();
  }
  if(!result.skipped&&!tryWebGPU)for(const [ortho,engine] of [['uv','node'],['flat','node'],['basic','node'],['basic','classic']]){
-  const url=new URL(base);url.search='';url.searchParams.set('debug','1');url.searchParams.set('renderer','webgl');url.searchParams.set('ortho',ortho);url.searchParams.set('mips','0');if(engine==='classic')url.searchParams.set('engine','classic');
+  const url=new URL(base);url.search='';url.searchParams.set('debug','1');url.searchParams.set('renderer','webgl');url.searchParams.set('ortho',ortho);url.searchParams.set('mips','0');url.searchParams.set('engine',engine==='classic'?'classic':'webgpu');
   const page=await browser.newPage({viewport:{width:823,height:384},isMobile:true,hasTouch:true});
   const errors=[],requests=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error'&&!m.text().includes('favicon'))errors.push(m.text())});page.on('request',r=>{if(new URL(r.url()).pathname.includes('/ortho/'))requests.push(r.url())});
   try{

@@ -1,6 +1,10 @@
 import * as THREE from 'three/webgpu';
 import {texture,vec4,mix,step} from 'three/tsl';
 import * as Classic from '../vendor/three/build/three.module.js';
+import {prepareClassicScene} from './pedome-classic-materials.mjs';
+// Static Pages dependencies (main workflow's module scanner):
+// import '../selftest.html'
+// import './pedome-selftest.mjs'
 
 const generated=new WeakSet(),uploaded=new WeakMap();
 const queries=()=>new URLSearchParams(location.search);
@@ -10,28 +14,11 @@ export function rendererOptions(){
  return {antialias:true,forceWebGL:!navigator.gpu||q.has('webgl')||q.get('renderer')==='webgl'};
 }
 export function createRenderer(){
- if(queries().get('engine')==='classic')return new Classic.WebGLRenderer({antialias:true,precision:'highp'});
+ if(queries().get('engine')!=='webgpu')return new Classic.WebGLRenderer({antialias:true,precision:'highp'});
  return new THREE.WebGPURenderer(rendererOptions());
 }
 export function renderDiagnosticScene(renderer,scene,camera){
- if(renderer.isWebGLRenderer){
-  // Keep the exact mesh buffers, camera and controllers. Suppress unrelated TSL effects.
-  const allowed=new Set(['ground','PrivateOrthophotoGround','streets','PlayerCar','RoadMarkings']);
-  for(const o of scene.children){
-   if(!allowed.has(o.name)&&!o.isLight){o.visible=false;continue;}
-   if(o.isLight)continue;
-   o.traverse(m=>{
-    if(!m.isMesh||!m.material)return;
-    if(m.geometry?.attributes?.position===undefined){m.visible=false;return;}
-    const convert=mat=>{
-     if(!mat?.isNodeMaterial)return mat;
-     const color=m.name==='asphalt'?0x444444:m.name==='sidewalks'||m.name==='kerbs'||m.name==='footpaths'?0x99958e:o.name==='PlayerCar'?0x1f6f4a:mat.color||0xffffff;
-     return new Classic.MeshBasicMaterial({color,map:mat.map||null,side:mat.side,transparent:mat.transparent,opacity:mat.opacity,depthWrite:mat.depthWrite});
-    };
-    if(Array.isArray(m.material)){if(m.material.some(x=>x.isNodeMaterial))m.material=m.material.map(convert);}else if(m.material.isNodeMaterial)m.material=convert(m.material);
-   });
-  }
- }
+ if(renderer.isWebGLRenderer)renderer.userDataClassic=prepareClassicScene(scene);
  renderer.render(scene,camera);
 }
 export function groundPolicy(renderer){
@@ -39,7 +26,7 @@ export function groundPolicy(renderer){
  if(renderer.isWebGLRenderer||b?.isWebGLBackend){const gl=renderer.isWebGLRenderer?renderer.getContext():b.gl,e=gl.getExtension('WEBGL_debug_renderer_info');gpu=String(gl.getParameter(e?e.UNMASKED_RENDERER_WEBGL:gl.RENDERER));}
  else gpu=JSON.stringify(b.device?.adapterInfo||{});
  const explicit=q.get('mips');
- return {mips:['0','gpu','offline'].includes(explicit)?explicit:q.get('srgb')==='0'?'gpu':/xclipse/i.test(gpu)?'0':'offline',srgb:q.get('srgb')!=='0',gpu};
+ return {mips:['0','gpu','offline'].includes(explicit)?explicit:renderer.isWebGLRenderer?'gpu':q.get('srgb')==='0'?'gpu':/xclipse/i.test(gpu)?'0':'offline',srgb:q.get('srgb')!=='0',gpu};
 }
 export async function loadOfflineTexture(root,data){
  const d=data.offline;if(!d||d.format!=='rgba8-bottom-up-srgb-gzip-v1')throw Error('Missing offline mip chain '+data.path);
@@ -56,7 +43,7 @@ export async function loadOfflineTexture(root,data){
 }
 export function setGroundMap(material,tex,renderer){
  material.map=tex;
- if(tex&&!groundPolicy(renderer).srgb){
+ if(tex&&!groundPolicy(renderer).srgb&&!renderer.isWebGLRenderer){
   if(!material.isNodeMaterial)throw Error('Terrain shader conversion requires NodeMaterial');
   const c=texture(tex).rgb;
   material.colorNode=vec4(mix(c.div(12.92),c.add(.055).div(1.055).pow(2.4),step(.04045,c)),1);
@@ -127,6 +114,7 @@ export async function installRenderDiagnostics(renderer){
   const panel=document.createElement('pre');panel.id='render-debug';
   Object.assign(panel.style,{position:'fixed',top:'52px',right:'6px',zIndex:'9',margin:'0',padding:'6px',background:'#111d',color:'white',font:'11px monospace',maxWidth:'80vw',maxHeight:'40vh',overflow:'auto',pointerEvents:'none',whiteSpace:'pre-wrap'});
   document.body.append(panel);
+  const link=document.createElement('a');link.href=new URL('../selftest.html',import.meta.url);link.textContent='Selftest GPU';link.style.cssText='position:fixed;right:8px;top:26px;z-index:10;background:#111;color:white;padding:4px';document.body.append(link);
   const update=()=>{
    const s=window.mapslop?.renderDebug?.();
    if(s){const t=s.textures;panel.textContent=JSON.stringify({...s,textures:{count:t.length,generated:t.filter(x=>x.generated).length,invalid:t.filter(x=>!x.pot||(x.mipMode==='0'?(x.generateMipmaps||x.minFilter!==1006):x.mipMode==='offline'?(x.generateMipmaps||!x.trilinear||x.manualLevels!==x.expectedLevels):(!x.generateMipmaps||!x.trilinear))).length,sample:t.find(x=>x.generated)||t[0]||null}},null,1);}
@@ -136,7 +124,7 @@ export async function installRenderDiagnostics(renderer){
  return (scene,ortho,camera)=>{
   const textures=new Set();
   scene.traverse(o=>{if(o.name==='ground'||o.name.startsWith('Ortho-')||['asphalt','sidewalks','footpaths','kerbs'].includes(o.name))for(const m of (Array.isArray(o.material)?o.material:[o.material]))if(m?.map)textures.add(m.map);});
-  return {backend,engine:classic?'classic':'webgpu-renderer',orthoMode:ortho?.report().mode||null,gpu,groundPolicy:groundPolicy(renderer),maxAnisotropy:classic?renderer.capabilities.getMaxAnisotropy():renderer.getMaxAnisotropy(),orthoEnabled:ortho?.group?.visible??false,
+  return {backend,engine:classic?'classic':'webgpu-renderer',classicScene:renderer.userDataClassic||null,orthoMode:ortho?.report().mode||null,gpu,groundPolicy:groundPolicy(renderer),maxAnisotropy:classic?renderer.capabilities.getMaxAnisotropy():renderer.getMaxAnisotropy(),orthoEnabled:ortho?.group?.visible??false,
    baseGroundVisible:ortho?.ground?.visible??scene.getObjectByName('ground')?.visible??null,
    shadows:renderer.shadowMap?.enabled??false,near:camera.near,far:camera.far,errors:[...errors],
    textures:[...textures].map(t=>textureState(t,renderer))};
