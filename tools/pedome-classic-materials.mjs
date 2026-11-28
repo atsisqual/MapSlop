@@ -57,7 +57,7 @@ function person(old){
 function converted(old,mesh,root){
  if(!old?.isNodeMaterial)return old;
  const a=mesh.geometry?.attributes||{};
- const kind=a.paint?'paint':a.partId?(root==='PlayerHelicopter'?'heli':'car'):a.skin?'person':old.isMeshBasicNodeMaterial&&old.transparent&&old.opacityNode?'shadow':['asphalt','sidewalks','kerbs','footpaths'].includes(mesh.name)?mesh.name:mesh.parent?.name==='bridges'?'asphalt':'base';
+ const kind=a.paint?'paint':a.partId?(root==='PlayerHelicopter'?'heli':'car'):a.skin?'person':old.isMeshBasicNodeMaterial&&old.transparent&&old.opacityNode&&old.fog===false?'shadow':['asphalt','sidewalks','kerbs','footpaths'].includes(mesh.name)?mesh.name:mesh.parent?.name==='bridges'?'asphalt':'base';
  let by=cache.get(old);if(!by){by=new Map();cache.set(old,by);}if(by.has(kind))return by.get(kind);
  const m=kind==='paint'?paint(old):kind==='car'||kind==='heli'?actor(old,kind==='heli'):kind==='person'?person(old):kind==='shadow'?shadow(old):kind==='base'?base(old,old.isMeshBasicNodeMaterial):road(old,kind);
  by.set(kind,m);return m;

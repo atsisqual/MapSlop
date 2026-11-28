@@ -13,7 +13,7 @@ function measure(p){let sum=0,bad=0,n=0,min=255,max=0;for(let y=72;y<184;y++)for
 function diff(a,b){let sum=0,n=0;for(let y=72;y<184;y++)for(let x=72;x<184;x++){const i=(y*size+x)*4;for(let k=0;k<3;k++){sum+=Math.abs(a[i+k]-b[i+k]);n++;}}return sum/n;}
 function gpu(gl){const e=gl.getExtension('WEBGL_debug_renderer_info');return {renderer:gl.getParameter(e?e.UNMASKED_RENDERER_WEBGL:gl.RENDERER),vendor:gl.getParameter(e?e.UNMASKED_VENDOR_WEBGL:gl.VENDOR),version:gl.getParameter(gl.VERSION)};}
 async function run(){
- $('run').disabled=true;$('copy').disabled=true;const lines=['MapSlop GPU selftest','Browser: '+navigator.userAgent,'Three.js: '+C.REVISION,'SHA: '+await fetch('../version.txt').then(r=>r.ok?r.text():fetch('./version.txt').then(q=>q.text())).catch(()=>'?')]; // version is corrected below for nested previews
+ $('run').disabled=true;$('copy').disabled=true;const lines=['MapSlop GPU selftest','Browser: '+navigator.userAgent,'Three.js: '+C.REVISION,'SHA: pending'];
  lines[3]='SHA: '+(await fetch('./version.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'unknown').catch(()=> 'unknown')).trim();
  const say=s=>{lines.push(s);$('report').textContent=lines.join('\n');};
  const baselines=new Map();
@@ -41,7 +41,7 @@ async function run(){
       const stat=measure(pixels);const ref=baselines.get(key);if(classic)baselines.set(key,pixels);
       const delta=ref?diff(pixels,ref):null,refStats=ref?measure(ref):null;
       const noisy=real?(refStats&&stat.outliers>Math.max(.045,refStats.outliers*2+.015)):(stat.outliers>.025||stat.mean>6);
-      const invalid=stat.range===0||(['uv','basic','standard'].includes(ortho)&&stat.range<15);
+      const center=(128*size+128)*4;const background=pixels[center]<5&&pixels[center+1]<5&&pixels[center+2]<5;const invalid=background||(['uv','basic','standard'].includes(ortho)&&stat.range<15);
       const verdict=invalid?'INCONCLUSIVO':real&&!ref?'INCONCLUSIVO':noisy?'RUÍDO':'LIMPO';
       say(engine+' '+key+': '+verdict+' | residual='+stat.mean.toFixed(2)+' outliers='+(100*stat.outliers).toFixed(2)+'%'+(delta===null?'':' delta clássico='+delta.toFixed(2)));
      }catch(e){say(engine+' '+key+': ERRO '+e.message);}finally{m?.dispose();g?.dispose();t?.dispose();}

@@ -26,7 +26,7 @@ export function groundPolicy(renderer){
  if(renderer.isWebGLRenderer||b?.isWebGLBackend){const gl=renderer.isWebGLRenderer?renderer.getContext():b.gl,e=gl.getExtension('WEBGL_debug_renderer_info');gpu=String(gl.getParameter(e?e.UNMASKED_RENDERER_WEBGL:gl.RENDERER));}
  else gpu=JSON.stringify(b.device?.adapterInfo||{});
  const explicit=q.get('mips');
- return {mips:['0','gpu','offline'].includes(explicit)?explicit:renderer.isWebGLRenderer?'gpu':q.get('srgb')==='0'?'gpu':/xclipse/i.test(gpu)?'0':'offline',srgb:q.get('srgb')!=='0',gpu};
+ return {mips:['0','gpu','offline'].includes(explicit)?explicit:renderer.isWebGLRenderer?'gpu':q.get('srgb')==='0'?'gpu':/xclipse/i.test(gpu)?'0':'offline',srgb:renderer.isWebGLRenderer||q.get('srgb')!=='0',gpu};
 }
 export async function loadOfflineTexture(root,data){
  const d=data.offline;if(!d||d.format!=='rgba8-bottom-up-srgb-gzip-v1')throw Error('Missing offline mip chain '+data.path);
