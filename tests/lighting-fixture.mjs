@@ -10,7 +10,7 @@ try{
   p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error'&&!m.text().includes('favicon'))errors.push(m.text());});
   await p.goto('http://127.0.0.1:8080/');
   await p.evaluate(async quality=>{
-   const THREE=await import('/vendor/three/build/three.webgpu.js');
+   const THREE=await import('/vendor/three/build/three.module.js');
    const {installLighting}=await import('/pedome-lighting.mjs');
    const renderer=new THREE.WebGLRenderer({antialias:false});renderer.setSize(640,480);document.body.appendChild(renderer.domElement);
    const scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d4ef);
