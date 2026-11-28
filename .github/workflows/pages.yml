@@ -19,6 +19,9 @@ on:
       - 'tools/build-orthophoto-tiles.py'
       - 'tools/verify-pot-orthophoto.py'
       - 'tools/apply-pages-preview.py'
+      - 'tools/install-local-church.py'
+      - 'tools/install-lighting-preview.py'
+      - 'tools/pedome-lighting.mjs'
   push:
     branches: [main]
     paths:
@@ -48,7 +51,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
-    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'agent/publish-combined' || github.head_ref == 'agent/android-render-hotfix' || github.head_ref == 'agent/main-pages-preview'))
+    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'agent/publish-combined' || github.head_ref == 'agent/android-render-hotfix' || github.head_ref == 'agent/main-pages-preview' || github.head_ref == 'agent/local-photogrammetry' || github.head_ref == 'agent/lighting-preview'))
     runs-on: ubuntu-24.04
     permissions:
       contents: read
@@ -113,6 +116,7 @@ jobs:
     env:
       BUILD_SHA: ${{ matrix.sha }}
       PREVIEW_REF: ${{ matrix.ref }}
+      FEATURE_REF: ${{ matrix.ref || (github.event_name == 'pull_request' && github.head_ref) || '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -221,8 +225,17 @@ jobs:
           archive=geodata-dgt-orthophoto-pot-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-${{ matrix.role }}
           gh release create "$archive" --repo "$GITHUB_REPOSITORY" --draft --target "$BUILD_SHA" --title "POT orthophoto derivative $BUILD_SHA" --notes "Verified original DGT sources; candidate only; no raw rasters. Browser gate and owner review separate." /tmp/pot-evidence/*
           test "$(gh release view "$archive" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft')" = true
+      - name: Apply church runtime contract with verified private inputs
+        if: env.FEATURE_REF == 'agent/local-photogrammetry'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python tools/apply-pages-preview.py /tmp/pedome
+          node --check /tmp/pedome/js/pedome.js
+          cmp /tmp/pedome/js/terrain.bin /tmp/pages-terrain/terrain-tin.bin
       - name: Apply explicit branch runtime contract
-        if: env.PREVIEW_REF != '' && env.PREVIEW_REF != 'agent/android-render-hotfix'
+        if: (env.PREVIEW_REF != '' && env.PREVIEW_REF != 'agent/android-render-hotfix' && env.PREVIEW_REF != 'agent/local-photogrammetry') || env.FEATURE_REF == 'agent/lighting-preview'
         run: |
           set -euo pipefail
           python tools/apply-pages-preview.py /tmp/pedome
@@ -238,6 +251,7 @@ jobs:
           src=pathlib.Path('/tmp/pedome')
           dst=pathlib.Path('/tmp/site/MapSlop')
           pending=['index.html','js/pedome.js']
+          if (src/'models/church.glb').is_file(): pending.append('models/church.glb')
           seen=set()
           # Copy ES module dependencies, not the upstream development tools, tests or capture data.
           aliases={'three':'vendor/three/build/three.webgpu.js','three/webgpu':'vendor/three/build/three.webgpu.js','three/tsl':'vendor/three/build/three.tsl.js'}
