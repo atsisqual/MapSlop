@@ -16,7 +16,10 @@ def main():
         s=s.replace(old,new)
     patch("import { installPedomeUI } from './pedome-ui.js';","import { installPedomeUI } from './pedome-ui.js';\nimport { installLighting } from './pedome-lighting.mjs';")
     patch("window.mapslop={GEO,controllers,camera,world,","const lighting=installLighting(scene,renderer,sun,scene.children.find(o=>o.isHemisphereLight),buildingGroup,new URLSearchParams(location.search).get('quality')||'low');\n window.mapslop={GEO,controllers,camera,world,lighting,")
-    patch("renderer.render(scene,camera);","lighting.update(camera);renderer.render(scene,camera);",2)
+    if "renderDiagnosticScene(renderer,scene,camera);" in s:
+        patch("renderDiagnosticScene(renderer,scene,camera);","lighting.update(camera);renderDiagnosticScene(renderer,scene,camera);",2)
+    else:
+        patch("renderer.render(scene,camera);","lighting.update(camera);renderer.render(scene,camera);",2)
     f.write_text(s)
     changed=[str(p.relative_to(a.runtime)) for p in a.runtime.rglob("*") if p.is_file() and sha(p)!=sha(a.output/p.relative_to(a.runtime))]
     if changed!=["js/pedome.js"]:raise ValueError("Unexpected files changed "+str(changed))

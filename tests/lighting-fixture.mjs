@@ -12,7 +12,7 @@ try{
   await p.evaluate(async quality=>{
    const THREE=await import('/vendor/three/build/three.webgpu.js');
    const {installLighting}=await import('/pedome-lighting.mjs');
-   const renderer=new THREE.WebGPURenderer({forceWebGL:true,antialias:false});await renderer.init();renderer.setSize(640,480);document.body.appendChild(renderer.domElement);
+   const renderer=new THREE.WebGLRenderer({antialias:false});renderer.setSize(640,480);document.body.appendChild(renderer.domElement);
    const scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d4ef);
    const hemi=new THREE.HemisphereLight(0xffffff,0x77805d,2.2),sun=new THREE.DirectionalLight(0xfff0d8,2.4);sun.position.set(90,140,50);scene.add(hemi,sun);
    const group=new THREE.Group();scene.add(group);const cube=new THREE.Mesh(new THREE.BoxGeometry(8,10,8),new THREE.MeshStandardMaterial({color:0xbca788}));cube.position.y=5;group.add(cube);
